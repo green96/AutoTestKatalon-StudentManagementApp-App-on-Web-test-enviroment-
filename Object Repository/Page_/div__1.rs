@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div__1</name>
+   <tag></tag>
+   <elementGuidId>ee8e1a8c-e0d0-497e-9af9-c4125619a646</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div:nth-child(2) > .r-userSelect-lrvibr > .r-userSelect-lrvibr[dir=&quot;auto&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[(name() = 'div') and (position() = 2)]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ')]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ') and (@dir = 'auto')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>02097603-5056-467d-8b15-86fa05f48198</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>dir</name>
+      <type>Main</type>
+      <value>auto</value>
+      <webElementGuid>25c0974b-b7af-4fd4-840d-e63651e574d9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>css-text-146c3p1 r-userSelect-lrvibr</value>
+      <webElementGuid>9bead0f0-8afe-43e1-ac2e-a68f36ef25f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value></value>
+      <webElementGuid>071e36a7-3e58-438b-82d1-ab6ce4dba609</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-995bbfd4ad3ef3409d89c88d22e5d822</value>
+      <webElementGuid>3fa95d5e-cf75-4ee5-8ec0-168366cfb201</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[(name() = 'div') and (position() = 2)]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ')]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ') and (@dir = 'auto')]</value>
+      <webElementGuid>da7561c4-de61-4a18-b9f9-b2fc715fa2c0</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[(name() = 'div') and (position() = 2)]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ')]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ') and (@dir = 'auto')]</value>
+      <webElementGuid>7ac38511-27a6-47bc-ac8a-a7cb549321e1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = '' or . = '')]</value>
+      <webElementGuid>a1c6c379-f899-4cd7-9f16-bbb1c98feabd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

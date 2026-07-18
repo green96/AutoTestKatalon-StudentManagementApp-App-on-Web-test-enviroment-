@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div__2</name>
+   <tag></tag>
+   <elementGuidId>dc11110a-5b1f-48d1-9cff-df5bf8afe974</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = '' or . = '')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.r-userSelect-lrvibr:nth-child(3) div:nth-child(1) .r-userSelect-lrvibr[dir=&quot;auto&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ') and (position() = 3)]//*[(name() = 'div') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ') and (@dir = 'auto')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>26887753-d6ef-49ad-b57b-23a6909d6b38</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>dir</name>
+      <type>Main</type>
+      <value>auto</value>
+      <webElementGuid>67b9c3cd-8f3e-4574-8420-0037ae3a6a8c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>css-text-146c3p1 r-userSelect-lrvibr</value>
+      <webElementGuid>3e4a65fe-e069-4c10-bb75-827b7cd576bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value></value>
+      <webElementGuid>4c8f9451-8e34-4768-95d1-5309f3cda541</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-314f92a0eb52cde31b77d0345f45a755</value>
+      <webElementGuid>ca3ae664-d860-445d-85ea-4cbe10da93d7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ') and (position() = 3)]//*[(name() = 'div') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ') and (@dir = 'auto')]</value>
+      <webElementGuid>89fa92c2-c362-4f32-a592-b3ae204a3ba4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ') and (position() = 3)]//*[(name() = 'div') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' r-userSelect-lrvibr ') and (@dir = 'auto')]</value>
+      <webElementGuid>757231bd-c2f3-4767-bc42-546b8318d9a4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = '' or . = '')]</value>
+      <webElementGuid>c306cbf7-a744-426c-844b-d9eb455dc03d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

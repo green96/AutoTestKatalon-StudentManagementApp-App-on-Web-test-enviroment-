@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>Test Data Thong Tin Sinh Vien</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>cda96ba9-7d65-4b8f-b86f-33e0bc58e106</dataFileGUID>
+   <dataSourceUrl>D:\File Hoc Tap\Kiểm soát chất lượng phần mềm_Thầy Nguyễn Bá Duy\Bao CaoCK\testdata\testdataThongTinSinhVien.xlsx</dataSourceUrl>
+   <driver>ExcelFile</driver>
+   <isInternalPath>true</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName>Sheet1</sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

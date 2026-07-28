@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Test Suite Thong Tin Sinh Vien</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>3</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>381ebc93-3069-404f-9c6e-d3332a1135f4</testSuiteGuid>
+   <testCaseLink>
+      <guid>33509575-0254-48ac-a080-1b6d95f426cf</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/ThongTinSinhVien</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>38578684-29b6-40c8-acd2-1bf9b83f73b3</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Test Data Thong Tin Sinh Vien</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>38578684-29b6-40c8-acd2-1bf9b83f73b3</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Email</value>
+         <variableId>69b35fc0-10da-4d0b-ada3-55d1d6b9d652</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>38578684-29b6-40c8-acd2-1bf9b83f73b3</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Pass</value>
+         <variableId>d1bffaf8-ec03-45db-b1c1-f2a8f870e52e</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>e5c3183d-2cb7-4649-a992-aaa9d7cdbeee</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>38578684-29b6-40c8-acd2-1bf9b83f73b3</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>kq1</value>
+         <variableId>2062818d-b0c9-4ae6-bbad-129e7c6971b3</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>38578684-29b6-40c8-acd2-1bf9b83f73b3</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>kq2</value>
+         <variableId>1a9f926c-d1e1-4892-a317-d64162d774d2</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>73dc9ccc-7d29-449c-9650-14fe08db8872</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>63f6db33-e52f-4525-a47c-1c850d8df142</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

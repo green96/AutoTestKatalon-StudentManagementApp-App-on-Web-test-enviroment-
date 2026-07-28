@@ -15,7 +15,7 @@
       <guid>cf8f40a2-83ff-4d9e-91f2-1e23d89300c4</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/Đăng nhập_TrangSinhVien_</testCaseId>
+      <testCaseId>Test Cases/Đăng nhập_TrangSinhVien</testCaseId>
       <testDataLink>
          <combinationType>ONE</combinationType>
          <id>edfcc412-7d4c-42b9-95d5-343b16c004f6</id>
@@ -30,19 +30,19 @@
          <testDataLinkId>edfcc412-7d4c-42b9-95d5-343b16c004f6</testDataLinkId>
          <type>DATA_COLUMN</type>
          <value>Email</value>
-         <variableId>f0dc400b-ed2a-44a1-8217-d0b82d015ed0</variableId>
+         <variableId>409970e8-0da6-4cde-b120-5ab51ca1d3e7</variableId>
       </variableLink>
       <variableLink>
          <testDataLinkId>edfcc412-7d4c-42b9-95d5-343b16c004f6</testDataLinkId>
          <type>DATA_COLUMN</type>
          <value>Pass</value>
-         <variableId>b6c51ccf-d98d-489b-86b9-38736cadfeb0</variableId>
+         <variableId>94082ff8-7a47-4eb7-8069-8129c59401a4</variableId>
       </variableLink>
       <variableLink>
          <testDataLinkId>edfcc412-7d4c-42b9-95d5-343b16c004f6</testDataLinkId>
          <type>DATA_COLUMN</type>
          <value>kq</value>
-         <variableId>adfeb757-13f6-44b9-9c20-ab422b81e064</variableId>
+         <variableId>0903c035-d5d3-420d-b91c-13dad73d6418</variableId>
       </variableLink>
    </testCaseLink>
 </TestSuiteEntity>

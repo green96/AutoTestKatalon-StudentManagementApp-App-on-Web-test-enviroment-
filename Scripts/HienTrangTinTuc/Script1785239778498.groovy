@@ -39,3 +39,5 @@ WebUI.click(findTestObject('TestTrangTinTuc/Page_/div_Tin tc'))
 
 def s = WebUI.getText(findTestObject('TestTrangTinTuc/Page_/div_XEM THM'))
 
+WebUI.verifyMatch(s, 'XEM THÊM', false)
+
